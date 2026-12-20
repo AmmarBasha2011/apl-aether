@@ -1,0 +1,20 @@
+{
+  "name": "aether",
+  "package": "aether-dsc",
+  "version": "1.0.0",
+  "title": "مكتبة aether للغة APL",
+  "description": "مكتبة aether للغة APL. كلمات عربية للغة APL تلف حزمة aether.",
+  "entry": "aether_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "aether-dsc"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "aether"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-aether"
+}
